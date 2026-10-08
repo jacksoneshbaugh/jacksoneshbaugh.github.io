@@ -1,40 +1,53 @@
 - id: retrofit
   title: "Recommending Energy Retrofits at the Neighborhood Level"
   dates: "Jun 2025 – present"
-  status: active         # active | in-review | archived
+  status: active
   summary: >
-    We use EnergyPlus™ simulations and neural networks to recommend energy efficiency
-    retrofits across neighborhoods rather than just individual buildings.
-  tags: [ energy, ml, recommender, sustainability ]
+    We develop computational methods for identifying and prioritizing residential
+    energy-efficiency retrofits at neighborhood scale. This work combines building-energy
+    simulation, synthetic housing data, machine learning, and heterogeneous evidence
+    sources to model retrofit opportunities when comprehensive building-level data or
+    ground-truth labels are unavailable. Methodological challenges arising from this work
+    have also motivated broader research on constructing supervision from heterogeneous
+    evidence without ground truth.
+  tags: [ energy, machine-learning, building-simulation, sustainability ]
   collaborators:
     - { name: "Jorge Silveyra", url: "https://compsci.lafayette.edu/people/jorge-silveyra/" }
     - { name: "Chetan Tiwari", url: "https://cas.gsu.edu/profile/chetan-tiwari/" }
   links:
-  related_pub_ids: [ S1 ]
+  related_pub_ids: [ synth_homes, align_before_combine ]
   related_talk_ids: [ T1, T2, T3, T4, T5 ]
 
 - id: lambda-linear
-  title: "Interpreting Regression Neural Networks with Linear Surrogates"
+  title: "Trustworthiness of Surrogate Explanations for Neural Networks"
   dates: "Apr 2025 – present"
   status: active
   summary: >
-    I investigate when linear models fail to faithfully represent neural networks and propose
-    the λ-score as a diagnostic; high surrogate fidelity ≠ accuracy.
-  tags: [ interpretability, theory, regression ]
+    I study when surrogate models provide trustworthy explanations of neural network behavior. 
+    This work examines the relationship between predictive accuracy, surrogate fidelity, and functional agreement, 
+    from global measures such as the λ-score to the spatial structure of teacher–surrogate disagreement. More broadly, 
+    the project investigates when apparently faithful surrogate explanations genuinely recover model behavior, where 
+    they fail, and how those failures can be characterized.
+  tags: [ interpretability, explainability, surrogate-models, neural-networks ]
   links:
-    - { label: "Code", url: "https://github.com/jacksoneshbaugh/lambda-linearity-score" }
-  related_pub_ids: [ W1 ]
+    - { label: "\"Faithful to What?\" Code", url: "https://github.com/jacksoneshbaugh/lambda-linearity-score" }
+    - { label: "\"Where Can I Trust You?\" Code", url: "https://github.com/jacksoneshbaugh/boundary-aware-surrogate-fidelity" }
+  related_pub_ids: [ faithful_to_what, where_can_i_trust_you ]
   related_talk_ids: [ T6 ]
 
-- id: fr-idioms
-  title: "Thesis: Detecting French Idioms"
+- id: idioms-thesis
+  title: "Honors Thesis: Computational Characterization of Idiomatic Language"
   dates: "Feb 2025 – present"
   advisors:
     - { name: "Sofia Serrano", url: "https://sites.lafayette.edu/serranos/" }
   status: active
   summary: >
-    My honors thesis will investigate how theoretical accounts of idiomatic language can be translated into computational models. Using a new French idiom corpus, I will explore how linguistic dimensions of idiomaticity—such as semantic opacity, syntactic flexibility, and conventionality—can be operationalized for natural language processing.
-  tags: [ computational, linguistics, nlp, multilingual, idioms ]
+    My honors thesis investigates how linguistic theories of idiomaticity can be translated
+    into computational representations for natural language processing. Focusing on properties
+    such as semantic opacity, syntactic flexibility, and conventionality, I am developing
+    methods for characterizing idiomatic expressions and evaluating whether learned language
+    representations capture the distinctions predicted by linguistic theory.
+  tags: [ computational-linguistics, nlp, multilingual, idioms, representation-learning ]
   links: [ ]
 
 - id: fr-idioms-saussure

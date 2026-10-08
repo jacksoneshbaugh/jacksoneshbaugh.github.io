@@ -74,3 +74,21 @@
   map_label: "Poster · ICLR 2026 Sci4DL Workshop"
   links:
     - { label: "Poster", url: "/uploads/posters/iclr-2026.pdf" }
+- id: ai_lafayette_panel
+  kind: panel
+  date: 2026-08-21
+  city: "Easton, PA"
+  lat: 40.6916
+  long: -75.2099
+  venue: "Lafayette College New Student Orientation"
+  title: "AI at Lafayette"
+  authors:
+    - "Laquintano, T. (moderator)"
+    - "Falbo, B."
+    - "Pfaffmann, J."
+    - "Fabian, K."
+    - "Avon, J."
+    - "Eshbaugh, J."
+    - "Penny, S."
+    - "Kenah, P."
+  map_label: "Invited Panel · Lafayette College"

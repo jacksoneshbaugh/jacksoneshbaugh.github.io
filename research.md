@@ -22,11 +22,113 @@ related:
 
 ## Research Interests
 
-<ul class="bullets">
-  <li><strong>Computational Linguistics & Computational Semantics</strong></li>
-  <li><strong>Representation Learning & ML Interpretability</strong></li>
-  <li><strong>Linguistically Informed Machine Learning</strong></li>
-</ul>
+<div class="card-row">
+    <div class="mini-card-research-interests">
+        <!-- Language -->
+        <svg class="mini-card-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <!-- Speech / language container -->
+    <path
+        d="M5 4.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-4.5 3v-3H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2z"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    />
+
+    <!-- Linguistic / semantic structure -->
+    <circle cx="12" cy="8" r="1.2"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"/>
+
+    <circle cx="8.5" cy="13.5" r="1.2"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"/>
+
+    <circle cx="15.5" cy="13.5" r="1.2"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"/>
+
+    <path
+        d="M11.3 9l-2 3.2M12.7 9l2 3.2"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+    />
+
+</svg>
+
+        <strong>Computational Linguistics &amp;<br>Computational Semantics</strong>
+    </div>
+
+    <div class="mini-card-research-interests">
+        <!-- Representations -->
+        <svg class="mini-card-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="6" cy="7" r="2"/>
+            <circle cx="18" cy="7" r="2"/>
+            <circle cx="12" cy="17" r="2"/>
+            <path d="M8 8l3 7M16 8l-3 7M8 7h8"
+                  fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round"/>
+        </svg>
+
+        <strong>Representation Learning &amp;<br>Interpretability</strong>
+    </div>
+
+    <div class="mini-card-research-interests">
+        <!-- Language + ML -->
+        <svg class="mini-card-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <!-- Text / linguistic input -->
+            <path
+                d="M3.5 7h6M3.5 10h5M3.5 13h6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+            />
+        
+            <!-- Flow into model -->
+            <path
+                d="M10.5 10h2.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+            />
+        
+            <!-- Small neural / computational network -->
+            <circle cx="15" cy="7" r="1.4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"/>
+        
+            <circle cx="15" cy="13" r="1.4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"/>
+        
+            <circle cx="20" cy="10" r="1.4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"/>
+        
+            <path
+                d="M16.3 7.7 18.7 9.3M16.3 12.3l2.4-1.6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+            />
+        </svg>
+
+        <strong>Linguistically Informed<br>Machine Learning</strong>
+    </div>
+
+</div>
 
 ---
 

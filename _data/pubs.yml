@@ -20,3 +20,25 @@
   arxiv: "arXiv:2509.09794"
   links:
     - { label: "DOI (Open Access)", url: "https://doi.org/10.1016/j.mlwa.2026.100959" }
+
+- id: where_can_i_trust_you
+  type: submitted
+  title: "\"Where Can I Trust You?\" Boundary-Aware Evaluation of Surrogate Fidelity"
+  authors: [ "Eshbaugh, J." ]
+  year: 2026
+  arxiv: "arXiv:2609.32230"
+  doi: "https://doi.org/10.48550/arXiv.2609.32230"
+  links:
+    - { label: "DOI", url: "https://doi.org/10.48550/arXiv.2609.32230" }
+    - { label: "PDF", url: "https://arxiv.org/pdf/2609.32230" }
+
+- id: align_before_combine
+  type: submitted
+  title: "Align Before You Combine: Reference Space Calibration for Supervision Without Ground Truth"
+  authors: [ "Eshbaugh, J.", "Silveyra, J." ]
+  year: 2026
+  arxiv: "arXiv:2610.09525"
+  doi: "https://doi.org/10.48550/arXiv.2610.09525"
+  links:
+    - { label: "DOI", url: "https://doi.org/10.48550/arXiv.2610.09525" }
+    - { label: "PDF", url: "https://arxiv.org/pdf/2610.09525" }

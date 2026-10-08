@@ -1,7 +1,6 @@
 title: Jackson Eshbaugh
 email: eshbaugj@lafayette.edu
-description:
-  en: "Jackson Eshbaugh is a computer science and French student at Lafayette College. His research explores computational semantics and machine learning interpretability, with a focus on understanding how learned representations correspond to the concepts they are intended to capture."
+description: "Jackson Eshbaugh is a computer science and French student at Lafayette College. His research explores computational semantics and machine learning interpretability, with a focus on understanding how learned representations correspond to the concepts they are intended to capture."
 baseurl: ""
 url: "https://jacksoneshbaugh.github.io"
 twitter_username: jacksoneshbaugh
@@ -15,6 +14,7 @@ author:
 header_pages:
   - about.md
   - research.md
+  - publications.md
   - teaching.md
   - cv.md
   - contact.md

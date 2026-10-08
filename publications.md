@@ -9,6 +9,8 @@ related:
     description: Academic projects I have or am working on and collaborations.
 ---
 
+Below is a list of my publications, preprints, presentations, posters, and talks.
+
 ## Publications & Preprints
 
 <div class="pub-list">
