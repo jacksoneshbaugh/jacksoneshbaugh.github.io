@@ -12,18 +12,11 @@ page_id: about
     <img src="/images/jackson.jpg" class="circular"/>
 </div>
 
-## Hi! I'm Jackson Eshbaugh, a computer science and French student at Lafayette College.
+## Hi! I'm Jackson Eshbaugh, a senior studying computer science and French (with a minor in mathematics) at Lafayette College.
 
-I am interested in computational linguistics, machine learning interpretability, and multilingual natural language
-processing. Broadly, I am fascinated by questions of
-language, meaning, and representation: how humans structure meaning through language, how machine learning models
-approximate that process, and how we can better understand the systems we build.
+I am a 2026 National Beinecke Scholar, member of Phi Beta Kappa, and president of Lafayette's chapter of Upsilon Pi Epsilon. My research sits at the intersection of computational linguistics, machine learning interpretability, and representation learning. Broadly, I am fascinated by questions of language, meaning, and representation: how humans structure meaning through language, how machine learning models approximate that process, and how we can rigorously test whether learned representations capture genuine conceptual structure.
 
-My current research spans several areas of machine learning and natural language processing, including linguistic
-approaches to idiom understanding, interpretability and evaluation in neural networks, and multimodal machine learning
-systems. Much of my work is driven by a common question: what does it actually mean for a model to “understand”
-language? I am especially interested in bringing ideas from linguistics and human language understanding into the design
-and evaluation of computational systems.
+My honors thesis monograph, *Read Between the Lines: Toward a Computational Theory of Idiomatic Expressions*, formalizes properties of non-compositional language from theoretical linguistics—such as role-structural decomposability over Abstract Meaning Representation (AMR) graphs, lemma-level conventionality, and syntactic flexibility—to evaluate how modern language models represent idiomatic meaning. Across neural network interpretability and applied machine learning, I also study boundary-aware surrogate fidelity and label-free calibration using synthetic ordinal reference spaces.
 
 In my research, I am particularly drawn to problems that sit between disciplines. I believe many important questions in
 AI cannot be answered through engineering alone, but require insights from linguistics, philosophy, cognitive science,

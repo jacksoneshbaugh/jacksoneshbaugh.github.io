@@ -9,14 +9,15 @@
     sources to model retrofit opportunities when comprehensive building-level data or
     ground-truth labels are unavailable. Methodological challenges arising from this work
     have also motivated broader research on constructing supervision from heterogeneous
-    evidence without ground truth.
+    evidence without ground truth, including extending calibration spaces into finite
+    distributive lattices for cost-aware sequential intervention planning.
   tags: [ energy, machine-learning, building-simulation, sustainability ]
   collaborators:
     - { name: "Jorge Silveyra", url: "https://compsci.lafayette.edu/people/jorge-silveyra/" }
     - { name: "Chetan Tiwari", url: "https://cas.gsu.edu/profile/chetan-tiwari/" }
   links:
   related_pub_ids: [ synth_homes, align_before_combine ]
-  related_talk_ids: [ T1, T2, T3, T4, T5 ]
+  related_talk_ids: [ T1, T2, T3, T4, T5, T7 ]
 
 - id: lambda-linear
   title: "Trustworthiness of Surrogate Explanations for Neural Networks"
@@ -36,22 +37,25 @@
   related_talk_ids: [ T6 ]
 
 - id: idioms-thesis
-  title: "Honors Thesis: Computational Characterization of Idiomatic Language"
+  title: "Read Between the Lines: Toward a Computational Theory of Idiomatic Expressions"
   dates: "Feb 2025 – present"
   advisors:
     - { name: "Sofia Serrano", url: "https://sites.lafayette.edu/serranos/" }
   status: active
   summary: >
-    My honors thesis investigates how linguistic theories of idiomaticity can be translated
-    into computational representations for natural language processing. Focusing on properties
-    such as semantic opacity, syntactic flexibility, and conventionality, I am developing
-    methods for characterizing idiomatic expressions and evaluating whether learned language
-    representations capture the distinctions predicted by linguistic theory.
+    My honors thesis monograph investigates how language models represent non-compositional
+    meaning. Grounded in Nunberg et al.'s theoretical account of idiomaticity, I formalize
+    role-structural decomposability via mathematical operations over Abstract Meaning
+    Representation (AMR) graphs, alongside computational measures of conventionality (via
+    lemma-level language-model probabilities) and syntactic flexibility. Empirically, I
+    evaluate these operationalized properties across dual-use expressions in large corpora,
+    measuring layer-wise representation geometry and differential surprisal under controlled
+    syntactic transformations.
   tags: [ computational-linguistics, nlp, multilingual, idioms, representation-learning ]
   links: [ ]
 
 - id: fr-idioms-saussure
-  title: "Aller de soi : les idioms face au modèle saussurien [Taking it for Granted: Idioms verses the Saussureian Model]"
+  title: "Aller de soi : les idioms face au modèle saussurien [Taking it for Granted: Idioms versus the Saussurean Model]"
   dates: "Jan. 2026 – May 2026"
   advisors:
     - { name: "Maria Hernandez", url: "https://lls.lafayette.edu/people/maria-hernandez/" }

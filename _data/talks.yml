@@ -92,3 +92,16 @@
     - "Penny, S."
     - "Kenah, P."
   map_label: "Invited Panel · Lafayette College"
+- id: T7
+  kind: poster
+  date: 2026-10-24
+  city: "Easton, PA"
+  lat: 40.6916
+  long: -75.2099
+  venue: "Lafayette College EXCEL Scholars Poster Session"
+  title: "Align Before You Combine: Reference Space Calibration for Supervision Without Ground Truth"
+  authors: [ "Eshbaugh, J.", "Silveyra, J." ]
+  publication: align_before_combine
+  map_label: "Poster · EXCEL Scholars (Fall 2026)"
+  links:
+    - { label: "Poster", url: "/uploads/posters/align-before-you-combine-10-24-2026.pdf" }

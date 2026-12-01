@@ -1,16 +1,23 @@
 - term: "F · 2026"
+  course: "FYS 137 · Not That Kind of Model (Guest Lecture)"
+  institution: "Lafayette College"
+  instructor: "Daniel Strömbom"
+  summary: "Co-lectured with Sofia Serrano on challenges brought about by high-variance models, covering the bias-variance tradeoff, overfitting, spurious features, and my paper \"Where Can I Trust You?\"."
+  links: [ ]
+
+- term: "F · 2026"
   course: "CS 203 · Computer Organization"
   institution: "Lafayette College"
-  instructor: "Jefferey Pfaffmann"
-  summary: "Will support instruction in a reimagined Computer Organization course, contributing to course materials, student support, and review activities."
+  instructor: "Jeffrey Pfaffmann"
+  status: active
+  summary: "Supporting instruction in a reimagined Computer Organization course, contributing to course materials, student support, and review activities."
   links: [ ]
 
 - term: "S · 2026"
   course: "CS 105 · Digital Media Computing"
   institution: "Lafayette College"
   instructor: "Sofia Serrano"
-  status: active
-  summary: "I continued to develop my instructional skills and served as a resource for students this semester."
+  summary: "Continued to develop instructional skills and served as a resource for students through labs and office hours."
   links: [ ]
 
 - term: "F · 2025"

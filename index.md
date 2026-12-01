@@ -16,9 +16,9 @@ description: "Jackson Eshbaugh — undergraduate researcher studying meaning, re
       <h1 class="hero-title">Jackson Eshbaugh</h1>
       <p class="hero-sub">Computational Semantics &bull; ML Interpretability &bull; Computational Linguistics</p>
       <p class="hero-body">
-        I study computer science and French at Lafayette College, focusing on how
-        artificial systems understand language—and how we can make those systems more
-        transparent, inclusive, and useful across disciplines.
+        I am a senior and 2026 Beinecke Scholar studying computer science and French at Lafayette College,
+        focusing on how artificial systems represent meaning—and how we can make those systems more
+        transparent, principled, and grounded in human language.
       </p>
       <p class="tagline">Interpreting models, embracing language, <strong>bridging disciplines</strong>.</p>
       <div class="scholar-links">
@@ -37,23 +37,23 @@ description: "Jackson Eshbaugh — undergraduate researcher studying meaning, re
 
     <div class="work-grid">
       <article class="work-card">
-        <span class="work-tag">Language Models</span>
-        <p>Linguistically grounded evaluation of language models</p>
+        <span class="work-tag">Computational Semantics</span>
+        <p>Formalizing idiomatic decomposability via Abstract Meaning Representations (AMRs)</p>
       </article>
 
       <article class="work-card">
-        <span class="work-tag">Computational Linguistics</span>
-        <p>French idiom understanding and representation</p>
+        <span class="work-tag">Language Models</span>
+        <p>Probing representation geometry and syntactic flexibility in LLMs</p>
       </article>
 
       <article class="work-card">
         <span class="work-tag">Interpretability</span>
-        <p>Neural network interpretability and explanation fidelity</p>
+        <p>Boundary-aware evaluation of surrogate explanation fidelity</p>
       </article>
 
       <article class="work-card">
-        <span class="work-tag">Multimodal ML</span>
-        <p>Urban energy modeling and multimodal machine learning systems</p>
+        <span class="work-tag">Weak Supervision</span>
+        <p>Calibration-first supervision and urban building energy modeling</p>
       </article>
     </div>
 
